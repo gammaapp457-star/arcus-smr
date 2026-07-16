@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Команда "ARCUS" — Малая модульная АЭС в Чуйской долине</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        /* Главный фон */
+        .hero {
+            width: 100%;
+            min-height: 100vh;
+
+            background: url("https://www.image2url.com/r2/default/images/1784160333842-e90b3bbc-0240-44a4-8f1b-a3d333da6922.avif")
+            center/cover no-repeat;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            color: white;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: white;
+            margin-top: 10px;
+        }
+
+        nav {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        .lang {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+
+        .lang button {
+            background: transparent;
+            border: 1px solid white;
+            color: white;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Главный фон -->
+<div class="hero">
+    <h1 id="title">Команда "ARCUS" — Малая модульная АЭС в Чуйской долине</h1>
+    <p id="subtitle">Концептуальный проект SMR на базе реакторной установки РИТМ‑200Н</p>
+</div>
+
+<!-- Меню -->
+<nav>
+    <a href="index.html">Главная</a>
+    <a href="project.html">О проекте</a>
+    <a href="object.html">Объект</a>
+    <a href="technology.html">Технология</a>
+    <a href="country.html">Страна</a>
+    <a href="region.html">Регион</a>
+    <a href="needs.html">Потребности</a>
+    <a href="safety.html">Безопасность</a>
+    <a href="finance.html">Финансы</a>
+    <a href="faq.html">FAQ</a>
+</nav>
+
+<!-- Переключение языка -->
+<div class="lang">
+    <button onclick="setRU()">RU</button>
+    <button onclick="setEN()">EN</button>
+</div>
+
+<!-- Скрипт переключения языка -->
+<script>
+function setRU() {
+    document.getElementById("title").innerText = "Команда ARCUS — Малая модульная АЭС в Чуйской долине";
+    document.getElementById("subtitle").innerText = "Концептуальный проект SMR на базе реакторной установки РИТМ‑200Н";
+}
+
+function setEN() {
+    document.getElementById("title").innerText = "ARCUS — Small Modular Nuclear Power Plant";
+    document.getElementById("subtitle").innerText = "Conceptual SMR project based on the RITM‑200N reactor";
+}
+</script>
+
+</body>
+</html>

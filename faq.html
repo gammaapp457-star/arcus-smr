@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>FAQ — ARCUS</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        /* Фон страницы */
+        .bg {
+            width: 100%;
+            min-height: 100vh;
+
+            background: url("https://www.image2url.com/r2/default/images/1784160333842-e90b3bbc-0240-44a4-8f1b-a3d333da6922.avif")
+            center/cover no-repeat;
+
+            padding: 20px;
+        }
+
+        nav {
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            margin-right: 12px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        h2 {
+            margin: 15px 0 20px 0;
+            font-size: 1.7rem;
+        }
+
+        /* FAQ стили */
+        .faq-item {
+            margin-bottom: 15px;
+        }
+
+        .faq-question {
+            width: 100%;
+            text-align: left;
+            background: transparent;
+            border: none;
+            color: white;
+            font-size: 1.25rem;
+            font-weight: bold;
+            cursor: pointer;
+            padding: 10px 0;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            color: white;
+            font-size: 1.1rem;
+            line-height: 1.4;
+            transition: max-height 0.35s ease, padding 0.35s ease;
+            padding: 0;
+        }
+
+        .faq-answer.open {
+            max-height: 300px;
+            padding: 10px 0;
+        }
+
+        .content {
+            width: 85%;
+            margin: auto;
+        }
+    </style>
+</head>
+
+<body class="bg">
+
+<!-- Меню -->
+<nav>
+    <a href="index.html">Главная</a>
+    <a href="project.html">О проекте</a>
+    <a href="object.html">Объект</a>
+    <a href="technology.html">Технология</a>
+    <a href="country.html">Страна</a>
+    <a href="region.html">Регион</a>
+    <a href="needs.html">Потребности</a>
+    <a href="safety.html">Безопасность</a>
+    <a href="finance.html">Финансы</a>
+    <a href="faq.html">FAQ</a>
+</nav>
+
+<div class="content">
+
+    <h2>FAQ — Часто задаваемые вопросы</h2>
+
+    <div class="faq">
+
+        <div class="faq-item">
+            <button class="faq-question">Насколько безопасна малая атомная станция?</button>
+            <div class="faq-answer">
+                Станция использует многоуровневые системы защиты, пассивное охлаждение и диоды данных.
+                Реактор РИТМ‑200Н соответствует международным стандартам безопасности.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">Может ли станция взорваться?</button>
+            <div class="faq-answer">
+                Нет. Конструкция реактора физически исключает возможность взрыва или неконтролируемой реакции.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">Будет ли радиация опасна для населения?</button>
+            <div class="faq-answer">
+                Уровень радиации за пределами станции ниже естественного фона. Все процессы проходят внутри
+                герметичного корпуса реактора.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">Как ИИ помогает станции?</button>
+            <div class="faq-answer">
+                ИИ анализирует данные датчиков, прогнозирует отклонения, выявляет аномалии и предупреждает операторов.
+                Он не управляет реактором, а повышает безопасность и снижает риски.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">Сколько энергии производит станция?</button>
+            <div class="faq-answer">
+                Около 55 МВт электрической мощности — достаточно для обеспечения промышленности и инфраструктуры региона.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">Будут ли созданы рабочие места?</button>
+            <div class="faq-answer">
+                Да. Проект создаёт рабочие места в энергетике, строительстве, IT, безопасности и обслуживании оборудования.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">Как станция повлияет на экономику?</button>
+            <div class="faq-answer">
+                Снизит импорт энергии, повысит стабильность сети, привлечёт инвестиции и создаст условия для развития
+                технологического кластера.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">Можно ли посещать станцию?</button>
+            <div class="faq-answer">
+                Для населения предусмотрены виртуальные экскурсии и информационный центр. Доступ на объект ограничен
+                из-за требований безопасности.
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- JS для плавного открытия -->
+<script>
+document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+        const answer = btn.nextElementSibling;
+        answer.classList.toggle('open');
+    });
+});
+</script>
+
+</body>
+</html>
